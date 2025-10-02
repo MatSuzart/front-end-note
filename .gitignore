@@ -1,0 +1,22 @@
+# Ignorar arquivos de dependências
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Ignorar arquivos de ambiente
+.env
+.env.local
+.env.*.local
+
+# Ignorar arquivos de build
+dist/
+build/
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar logs
+*.log
+logs/
