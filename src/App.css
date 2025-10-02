@@ -1,0 +1,133 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.25rem;
+  --background: #1A1A2E;
+  --foreground: #F0F0F0;
+  --card: #252540;
+  --card-foreground: #F0F0F0;
+  --popover: #252540;
+  --popover-foreground: #F0F0F0;
+  --primary: #6A0572;
+  --primary-foreground: #F0F0F0;
+  --secondary: #3C4048;
+  --secondary-foreground: #F0F0F0;
+  --muted: #3C4048;
+  --muted-foreground: #A0A0A0;
+  --accent: #E8B800;
+  --accent-foreground: #1A1A2E;
+  --destructive: #ef4444;
+  --border: #3C4048;
+  --input: #3C4048;
+  --ring: #6A0572;
+  --chart-1: #6A0572;
+  --chart-2: #E8B800;
+  --chart-3: #F0F0F0;
+  --chart-4: #3C4048;
+  --chart-5: #1A1A2E;
+  --sidebar: #1A1A2E;
+  --sidebar-foreground: #F0F0F0;
+  --sidebar-primary: #6A0572;
+  --sidebar-primary-foreground: #F0F0F0;
+  --sidebar-accent: #3C4048;
+  --sidebar-accent-foreground: #F0F0F0;
+  --sidebar-border: #3C4048;
+  --sidebar-ring: #6A0572;
+}
+
+
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+  }
+  
+  h1, h2, h3 {
+    font-family: 'Clash Display', 'Inter', sans-serif;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  
+  h1 {
+    font-size: clamp(2.5rem, 5vw, 3.815rem);
+    letter-spacing: -1.5px;
+  }
+  
+  h2 {
+    font-size: clamp(2rem, 4vw, 3.052rem);
+    letter-spacing: -0.5px;
+  }
+  
+  h3 {
+    font-size: clamp(1.563rem, 3vw, 2.441rem);
+    letter-spacing: 0px;
+  }
+  
+  h4 {
+    font-size: clamp(1.25rem, 2.5vw, 1.953rem);
+    font-weight: 700;
+    letter-spacing: 0.25px;
+  }
+  
+  p {
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+    letter-spacing: 0.5px;
+  }
+  
+  a {
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  a:hover {
+    color: var(--primary);
+  }
+}
